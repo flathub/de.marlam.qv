@@ -37,8 +37,8 @@ modules:
       - -DEXIV2_ENABLE_INIH=OFF
     sources:
       - type: archive
-        url: https://github.com/Exiv2/exiv2/archive/refs/tags/v0.28.8.tar.gz
-        sha256: ea51b0609f58a9afa063b60daa1539948b62247721e154f4fff0ad3aec9f9756
+        url: https://github.com/Exiv2/exiv2/archive/refs/tags/v0.28.9.tar.gz
+        sha256: 700b76b97695b2fab4ef8c79619c68ae57d09e0c130724791cafbd39e0eb4aef
     cleanup:
       - '/bin'
   # Dcmtk: used by libtgd to read DICOM medical image data
@@ -49,8 +49,8 @@ modules:
       - -DBUILD_SHARED_LIBS=ON
     sources:
       - type: archive
-        url: https://github.com/DCMTK/dcmtk/archive/refs/tags/DCMTK-3.7.0.tar.gz
-        sha256: 5bb3ec8317dc465788bed2ca789e76d03ae5848c9381cce3b14c1a3f8b6aca56
+        url: https://github.com/DCMTK/dcmtk/archive/refs/tags/DCMTK-3.7.1.tar.gz
+        sha256: 38ac8fceebe201921f6c101493e9611ba12fb5c597db7311df26e95d6d6bf39a
     cleanup:
       - '/bin'
   # libdeflate: prerequisite for OpenEXR
@@ -58,8 +58,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://github.com/ebiggers/libdeflate/releases/download/v1.25/libdeflate-1.25.tar.gz
-        sha256: fed5cd22f00f30cc4c2e5329f94e2b8a901df9fa45ee255cb70e2b0b42344477
+        url: https://github.com/ebiggers/libdeflate/releases/download/v1.27/libdeflate-1.27.tar.gz
+        sha256: fd87458fadf2cbac51d66762c81f41ed7c7a2bb42047f3c4e6cb74675bae9c72
     cleanup:
       - '/bin'
   # Imath: prerequisite for OpenEXR
@@ -67,15 +67,15 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://github.com/AcademySoftwareFoundation/Imath/releases/download/v3.2.2/Imath-3.2.2.tar.gz
-        sha256: 0f5a783b424f374e6f27ec8b0c73130e89b08814ac8fa2e84fd7fe0b05862c53
+        url: https://github.com/AcademySoftwareFoundation/Imath/releases/download/v3.2.3/Imath-3.2.3.tar.gz
+        sha256: 72f498e7073890a2a1b870e453908a07c9725f9d1384527043a38578bfb4ef31
   # OpenEXR: used by libtgd to read EXR image data
   - name: OpenEXR
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://github.com/AcademySoftwareFoundation/openexr/releases/download/v3.3.12/openexr-3.3.12.tar.gz
-        sha256: 1b1526b0e6f83db906b0793b59abc2c25f67bbe16755f5a936bdaf8780438f8d
+        url: https://github.com/AcademySoftwareFoundation/openexr/releases/download/v3.3.17/openexr-3.3.17.tar.gz
+        sha256: b541056e5e7b792d49eeded546f9d96658cd1ba38cb24fe59fe776df12c1a26c
     cleanup:
       - '/bin'
   # cfitsio: used by libtgd to read FITS astronomy data
@@ -84,8 +84,8 @@ modules:
     builddir: true
     sources:
       - type: archive
-        url: https://github.com/heasarc/cfitsio/archive/refs/tags/cfitsio-4.6.4.tar.gz
-        sha256: fb09b18638b0a71fa3c2612aac4fafd29cae8642266ba690803eb95f037a5268
+        url: https://github.com/heasarc/cfitsio/archive/refs/tags/cfitsio-4.7.0.tar.gz
+        sha256: f281ca292407d8682e83a37ea68fce6e1383d2449d923647ea62fa0570c59aee
     cleanup:
       - '/bin'
   # Boost: recommended (though not strictly required) by poppler for performance reasons.
@@ -98,8 +98,8 @@ modules:
       - ./b2 install
     sources:
       - type: archive
-        url: https://archives.boost.io/release/1.91.0/source/boost_1_91_0.tar.bz2
-        sha256: de5e6b0e4913395c6bdfa90537febd9028ea4c0735d2cdb0cd9b45d5f51264f5
+        url: https://archives.boost.io/release/1.93.0/source/boost_1_93_0.tar.bz2
+        sha256: f398a9271c363c7a6bb51f57734db9226dd8a89be2bad6792ba906c9e5b0febb
     cleanup:
       - '/lib/libboost*'
   # poppler: used by libtgd to read PDFs
@@ -115,8 +115,8 @@ modules:
       - -DENABLE_LIBCURL=OFF
     sources:
       - type: archive
-        url: https://poppler.freedesktop.org/poppler-26.07.0.tar.xz
-        sha256: 304832f48f8a47fdca90c6b6d1f684e68f37c10c9a0726f345f4ca9df4ca01e2
+        url: https://poppler.freedesktop.org/poppler-26.12.0.tar.xz
+        sha256: 1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024
     cleanup:
       - '/bin'
   # pfstools: libpfs is used by libtgd to read PFS image data
@@ -146,8 +146,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://github.com/tbeu/matio/releases/download/v1.5.30/matio-1.5.30.tar.gz
-        sha256: 8bd3b9477042ecc00dd71c04762fa58468e14cccc32fd8c6826c2da1e8bc3107
+        url: https://github.com/tbeu/matio/releases/download/v1.6.0/matio-1.6.0.tar.gz
+        sha256: 1481dc74e01d249e90f064333f969369fe3dd11d6cc6963e8635c581aa5d7711
     cleanup:
       - '/bin'
   # ImageMagick: used by libtgd to read a few exotic file formats that don't have their own importer
@@ -155,8 +155,8 @@ modules:
     buildsystem: autotools
     sources:
       - type: archive
-        url: https://github.com/ImageMagick/ImageMagick/archive/refs/tags/7.1.2-29.tar.gz
-        sha256: b05924ad73c6932ba62c9b32f338f0619b90b767162c8b767f3566556187a284
+        url: https://github.com/ImageMagick/ImageMagick/archive/refs/tags/7.1.2-38.tar.gz
+        sha256: 87b7fa4c3190143d77acf1ecf0006f2ac8b492bccbab018f7189ed0cc82e1605
     cleanup:
       - '/bin'
   # PROJ: prerequisite for GDAL
@@ -166,8 +166,8 @@ modules:
       - -DBUILD_TESTING=OFF
     sources:
       - type: archive
-        url: https://download.osgeo.org/proj/proj-9.8.1.tar.gz
-        sha256: af5b731c145c1d13c4e3b4eeb7d167e94e845e440f71e3496b4ed8dae0291960
+        url: https://download.osgeo.org/proj/proj-9.9.0.tar.gz
+        sha256: 791a0610547eeabb17006cfd49cdbd2034f3240f47ed5e88a1031811f4e2bcf3
     cleanup:
       - '/bin'
   # GDAL: used by libtgd to read all sorts of Remote Sensing image data
@@ -178,8 +178,8 @@ modules:
       - -DGDAL_USE_POPPLER=OFF
     sources:
       - type: archive
-        url: https://github.com/OSGeo/gdal/releases/download/v3.13.2/gdal-3.13.2.tar.xz
-        sha256: 0200b7878d837a7f475ff4070121d0e601f8ef801c2fd83a64294c544f609211
+        url: https://github.com/OSGeo/gdal/releases/download/v3.13.4/gdal-3.13.4.tar.xz
+        sha256: 25a42ef83b89f24686aea4f6ef83c245c507100a3733543512dad468209d819b
     cleanup:
       - '/bin'
   # tgd: used by qv to read images and data files in almost any format, and manage the data in memory
@@ -198,5 +198,5 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://marlam.de/qv/releases/qv-6.1.tar.gz
-        sha256: 2ae31cf0c905c69386e1a4b739b1b03e3c67e977a8a0a140ff1f934e1c70e54a
+        url: https://marlam.de/qv/releases/qv-6.2.tar.gz
+        sha256: 011ca04c6601a750b116dd31277be6af3ae1dba2c376c67393e984dac45e32b3
